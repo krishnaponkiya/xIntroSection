@@ -276,8 +276,21 @@ footer {
 
 /* Overlay */
 
+/* Overlay */
+
 .overlay {
-    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 20;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
 }
 
 /* Responsive */
@@ -385,14 +398,6 @@ footer {
 
     .register-btn {
         padding: 12px !important;
-    }
-
-    .overlay.active {
-        display: block;
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.55);
-        z-index: 20;
     }
 
     body.menu-open {
