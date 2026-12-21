@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snap - Make Remote Work</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="snap's logo">
+        </a>
+
+        <nav class="navigation" id="navigation">
+
+            <ul class="nav-links">
+
+                <li class="nav-item">
+                    <button class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="features-dropdown">
+                        Features
+                        <span class="arrow"></span>
+                    </button>
+
+                    <ul class="dropdown-list" id="features-dropdown">
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <span>📝</span> Todo List
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#">
+                                <span>📅</span> Calendar
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#">
+                                <span>🔔</span> Reminders
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#">
+                                <span>⏰</span> Planning
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="company-dropdown">
+                        Company
+                        <span class="arrow"></span>
+                    </button>
+
+                    <ul class="dropdown-list" id="company-dropdown">
+                        <li class="dropdown-link">
+                            <a href="#">History</a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#">Our Team</a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#">Blog</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Careers</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link">About</a>
+                </li>
+
+            </ul>
+
+            <div class="registration">
+                <button class="login-btn">Login</button>
+                <button class="register-btn">Register</button>
+            </div>
+
+        </nav>
+
+        <button class="open-menu" aria-label="Open menu" aria-expanded="false" aria-controls="navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <button class="close-menu" aria-label="Close menu">
+            &times;
+        </button>
+
+    </header>
+
+    <div class="overlay"></div>
+
+    <main class="hero">
+
+        <div class="text-content">
+
+            <h1>Make remote work</h1>
+
+            <p>
+                Get your team in sync, no matter your location.
+                Streamline processes, create team rituals, and
+                watch productivity soar.
+            </p>
+
+            <button class="learn-more">Learn more</button>
+
+            <div class="clients">
+
+                <img src="./assets/images/client-databiz.svg" alt="Databiz logo">
+
+                <img src="./assets/images/client-audiophile.svg" alt="Audiophile logo">
+
+                <img src="./assets/images/client-meet.svg" alt="Meet logo">
+
+                <img src="./assets/images/client-maker.svg" alt="Maker logo">
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <picture>
+                <source media="(min-width: 769px)" srcset="./assets/images/image-hero-desktop.png">
+
+                <img src="./assets/images/image-hero-mobile.png" alt="A person working remotely using a laptop">
+            </picture>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="attribution">
+            Challenge by
+            <a href="https://crio.do" target="_blank" rel="noopener noreferrer">Crio</a>.
+            Coded with HTML, CSS and JavaScript.
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
