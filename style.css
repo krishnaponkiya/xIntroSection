@@ -297,6 +297,11 @@ footer {
 
 @media (max-width: 768px) {
 
+    .overlay {
+        right: min(65%, 300px);
+        /* same as the menu width */
+    }
+
     .header {
         height: 75px;
         padding: 0 20px;
@@ -399,6 +404,7 @@ footer {
     .register-btn {
         padding: 12px !important;
     }
+
 
     body.menu-open {
         overflow: hidden;
