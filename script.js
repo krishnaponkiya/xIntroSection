@@ -28,6 +28,7 @@ function closeMobileMenu() {
 function closeAllDropdowns() {
     dropdownButtons.forEach(button => {
         button.setAttribute('aria-expanded', 'false');
+        button.classList.remove('link-open'); // added
 
         const dropdownId = button.getAttribute('aria-controls');
         const dropdown = document.getElementById(dropdownId);
@@ -63,6 +64,7 @@ dropdownButtons.forEach(button => {
         // Open selected dropdown if it was previously closed
         if (!isOpen) {
             dropdown.classList.add('show');
+            button.classList.add('link-open'); // added
             button.setAttribute('aria-expanded', 'true');
         }
 
